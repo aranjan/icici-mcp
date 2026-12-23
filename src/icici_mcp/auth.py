@@ -21,7 +21,7 @@ def _setup_logger():
     logger = logging.getLogger("icici_mcp")
     if not logger.handlers:
         handler = RotatingFileHandler(
-            Path.home() / ".icici-mcp.log", maxBytes=5*1024*1024, backupCount=3
+            os.environ.get("ICICI_MCP_LOG_FILE", str(Path.home() / ".icici-mcp.log")), maxBytes=5*1024*1024, backupCount=3
         )
         handler.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s"))
         logger.addHandler(handler)

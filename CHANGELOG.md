@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Log file path can be overridden with `ICICI_MCP_LOG_FILE`
+
+### Fixed
+- Tests no longer write to the real `~/.icici-mcp.log`, trade audit log or token cache
+
 ## [0.1.4] - 2026-12-23
 
 ### Fixed
