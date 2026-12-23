@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.4] - 2026-12-23
+
+### Fixed
+- Pin `mcp>=1.26,<2`: mcp 2.x removed `mcp.server.fastmcp`, so fresh installs failed on import
+
 ## [0.1.0] - 2026-03-25
 
 ### Added
